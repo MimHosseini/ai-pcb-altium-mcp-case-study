@@ -1,0 +1,5 @@
+*.pdf binary
+*.PcbDoc binary
+*.SchDoc binary
+*.PcbLib binary
+*.SchLib binary

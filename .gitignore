@@ -1,0 +1,64 @@
+# ============================================================
+# Altium Designer Project .gitignore
+# Tailored for PCB_Project_MCP_TEST / altium-mcp-ai-mosfet-driver
+# ============================================================
+
+# --- Altium Designer Local History & Lock/Temp Files ---
+History/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPcbStructure
+*.~*
+~$*
+*.bak
+*.tmp
+*.temp
+*.$$$
+*.DAT
+*.swp
+
+# --- Altium Logs, Check Reports & Generated Outputs ---
+Project Logs for */
+Project Outputs for */
+*.LOG
+*.log
+*.ERR
+*.err
+*.DRC
+*.drc
+*.REP
+*.rep
+*.RUL
+*.ECO
+*.eco
+*.OutJob.bak
+
+# --- Delphi Script Runtime Cache (Altium_API.PrjScr if copied locally) ---
+*.dcu
+
+# --- Third-Party Component Archives (Licensing / Redistribution) ---
+# Download the 5 SamacSys/CSE zips separately from Component Search Engine / Mouser
+cse_zips/
+cse_imports/
+
+# --- Local Video / Scratch / Temporary Exports ---
+Edited_Output/
+scratch/
+*.step.tmp
+PCB1_check.step
+
+# --- Python / Editor / OS Junk ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+*.log.jsonl
+altium-mcp-ai-mosfet-driver-repo-kit.zip
